@@ -38,6 +38,7 @@ async function call<T extends HttpMessageBody>({
         headers: {
           Accept: 'application/json',
           Authorization: `Bearer ${apiKey}`,
+          'X-MagicHour-Source': 'activepieces',
           ...(data === undefined
             ? {}
             : {
