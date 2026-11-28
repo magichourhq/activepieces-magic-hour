@@ -1,6 +1,6 @@
 {
   "name": "@magichourhq/piece-magic-hour",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Activepieces piece for Magic Hour: generate and edit images and videos with the Magic Hour API",
   "packageManager": "yarn@4.18.0",
   "main": "./dist/index.js",
