@@ -5,7 +5,7 @@ import { magicHourApi } from './common/client';
 export const magicHourAuth = PieceAuth.SecretText({
   displayName: 'API Key',
   description:
-    'Create an API key in the [Magic Hour Developer Hub](https://magichour.ai/developer). Generation actions use account credits.',
+    'Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys). Generation actions use account credits.',
   required: true,
   validate: async ({ auth }) => {
     try {

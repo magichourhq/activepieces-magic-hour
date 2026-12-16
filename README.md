@@ -10,17 +10,25 @@ An installable Activepieces piece for the [Magic Hour API](https://docs.magichou
 - Generate signed source-media upload URLs
 - Create images from text
 - Edit one or more images
+- Estimate video credits before starting a project (requires a newer build than 0.1.5)
 - Create videos from an image or text prompt
 - Swap faces in photos
 - Create talking-photo videos
 - Read image, video, or audio project status and download URLs
 - Call Magic Hour JSON API endpoints through the custom API action, using a relative path, method, optional query parameters, and JSON body
 
-Generation is asynchronous. Creation actions return a project ID. Use Get Project with the corresponding media type until the project reaches a terminal status, then use its download URLs.
+Generation is asynchronous. For images, videos and audio, pass the returned project ID and the matching media type to **Get Project**.
+
+## Check the cost and retrieve a video
+
+1. In **Estimate Video Credits**, select **Create Video From Image** or **Create Video From Text**. Match the duration, model, resolution and audio settings you plan to use. The [estimate](https://docs.magichour.ai/api-reference/video-projects/estimate-video-credits) uses no credits and does not check your balance or plan eligibility.
+2. Check `estimated_credits` against your budget. If Auto Reload is on, the render could trigger a credit pack purchase. Run the matching creation action only after you approve the estimate and any potential purchase.
+3. Save the returned `id`. In **Get Project**, choose **Video** and enter that ID. If the video is still processing or the check times out, wait and run **Get Project** again with the same ID. Running the creation action again starts another billable job.
+4. When the status is `complete`, use `downloads[0].url`. If the project fails or is canceled, stop and check its status and error details.
 
 ## Authentication
 
-Create an API key in the [Magic Hour Developer Hub](https://magichour.ai/developer). The key is stored as an Activepieces secret and sent only as a bearer token to `https://api.magichour.ai/v1`. Requests enforce TLS certificate verification and do not follow redirects. The custom action accepts JSON only; arbitrary destinations, custom authorization headers, raw/form-data bodies, binary responses, and proxy settings are not supported.
+Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys). The key is stored as an Activepieces secret and sent only as a bearer token to `https://api.magichour.ai/v1`. Requests enforce TLS certificate verification and do not follow redirects. The custom action accepts JSON only. Arbitrary destinations, custom authorization headers, raw/form-data bodies, binary responses, and proxy settings are not supported.
 
 ## Install
 
