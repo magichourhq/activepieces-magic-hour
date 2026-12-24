@@ -10,7 +10,7 @@ An installable Activepieces piece for the [Magic Hour API](https://docs.magichou
 - Generate signed source-media upload URLs
 - Create images from text
 - Edit one or more images
-- Estimate video credits before starting a project (requires a newer build than 0.1.5)
+- Estimate video credits before starting a project
 - Create videos from an image or text prompt
 - Swap faces in photos
 - Create talking-photo videos
