@@ -3,6 +3,7 @@ import { PieceCategory } from '@activepieces/shared';
 import { createImageAction } from './lib/actions/create-image';
 import { customApiCallAction } from './lib/actions/custom-api-call';
 import { editImageAction } from './lib/actions/edit-image';
+import { estimateVideoCreditsAction } from './lib/actions/estimate-video-credits';
 import { faceSwapPhotoAction } from './lib/actions/face-swap-photo';
 import { generateUploadUrlsAction } from './lib/actions/generate-upload-urls';
 import { getAccountAction } from './lib/actions/get-account';
@@ -26,6 +27,7 @@ export const magicHour = createPiece({
     generateUploadUrlsAction,
     createImageAction,
     editImageAction,
+    estimateVideoCreditsAction,
     imageToVideoAction,
     textToVideoAction,
     faceSwapPhotoAction,
