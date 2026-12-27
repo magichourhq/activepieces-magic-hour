@@ -1,6 +1,6 @@
 {
   "Generate and edit images, videos, and audio with the Magic Hour API.": "Generate and edit images, videos, and audio with the Magic Hour API.",
-  "Create an API key in the [Magic Hour Developer Hub](https://magichour.ai/developer). Generation actions use account credits.": "Create an API key in the [Magic Hour Developer Hub](https://magichour.ai/developer). Generation actions use account credits.",
+  "Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys). Generation actions use account credits.": "Create a key in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys). Generation actions use account credits.",
   "Get Account": "Get Account",
   "Get the connected Magic Hour account and credit balance.": "Get the connected Magic Hour account and credit balance.",
   "Generate Asset Upload URLs": "Generate Asset Upload URLs",
